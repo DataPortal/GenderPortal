@@ -1,7 +1,7 @@
 {
   "admin1": [
     {
-      "geo_id": "7d4d1184-e9e1-422f-8013-3fcd18b1ca5b",
+      "geo_id": "1973ea2f-af65-4237-93d7-21fbce57d035",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Nord-Kivu",
@@ -10,7 +10,7 @@
       "lon": 29.2
     },
     {
-      "geo_id": "3f251c0b-3d63-47e1-8be1-fac14b35805f",
+      "geo_id": "9f3ace52-22ee-4653-8ec7-83eef823eae6",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Sud-Kivu",
@@ -19,7 +19,7 @@
       "lon": 28.8
     },
     {
-      "geo_id": "ae78e27f-ed32-447f-ac7b-31252787080b",
+      "geo_id": "694e1cc6-aab5-4388-b63c-6212c5d04738",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Ituri",
@@ -28,7 +28,7 @@
       "lon": 30.5
     },
     {
-      "geo_id": "c50c305f-fa50-4bb4-9719-f82a24a225c6",
+      "geo_id": "5854afcf-742f-41f5-ac12-8d4c2ce230a4",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Kasaï",
@@ -37,7 +37,7 @@
       "lon": 22.4
     },
     {
-      "geo_id": "3affbc74-43e9-4a88-91be-b524458e4194",
+      "geo_id": "250fac31-97b6-4f08-a72e-6125440aae8f",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Kinshasa",
@@ -46,7 +46,7 @@
       "lon": 15.3
     },
     {
-      "geo_id": "0b08885a-7da4-4af2-b205-c90855d84dc7",
+      "geo_id": "cca8901f-0ec4-4adf-bc6d-5ab6092ec3d2",
       "country": "Democratic Republic of the Congo",
       "iso3": "COD",
       "admin1": "Tanganyika",
